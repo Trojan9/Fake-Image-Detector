@@ -7,7 +7,7 @@ import os
 import shutil
 
 # REPLACE THIS WITH YOUR ACTUAL TOKEN FROM https://huggingface.co/settings/tokens
-HF_TOKEN = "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"  # Replace with your actual token starting with "hf_"
+HF_TOKEN = "YOUR_HUGGING_FACE_TOKEN_HERE"  # Replace with your actual token starting with "hf_"
 HF_USERNAME = "Trojan9"
 SPACE_NAME = "fake-media-detector"
 REPO_ID = f"{HF_USERNAME}/{SPACE_NAME}"

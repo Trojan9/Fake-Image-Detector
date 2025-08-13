@@ -40,7 +40,7 @@ def log_progress(message):
 
 def download_unsplash_images(query, count=1000):
     """Download real images from Unsplash"""
-    UNSPLASH_ACCESS_KEY = "YOUR_ACCESS_KEY"  # Get from https://unsplash.com/developers
+    UNSPLASH_ACCESS_KEY = "YOUR_UNSPLASH_ACCESS_KEY_HERE"  # Get from https://unsplash.com/developers
 
     url = "https://api.unsplash.com/search/photos"
     headers = {"Authorization": f"Client-ID {UNSPLASH_ACCESS_KEY}"}
@@ -88,7 +88,7 @@ def download_unsplash_images(query, count=1000):
 
 def download_pexels_images(query, count=1000):
     """Download real images from Pexels"""
-    PEXELS_API_KEY = "YOUR_API_KEY"  # Get from https://www.pexels.com/api/
+    PEXELS_API_KEY = "YOUR_PEXELS_API_KEY_HERE"  # Get from https://www.pexels.com/api/
 
     url = "https://api.pexels.com/v1/search"
     headers = {"Authorization": PEXELS_API_KEY}
@@ -306,8 +306,8 @@ def scrape_reddit_images(subreddit_name, count=1000):
 
         # Set up Reddit API (you'll need to get credentials)
         reddit = praw.Reddit(
-            client_id="0Cg65yypqxVJNGmX0e_0WA",
-            client_secret="3PNa4-ah9bohx0KY2lSmzB77gbr0bQ",
+            client_id="YOUR_REDDIT_CLIENT_ID_HERE",
+            client_secret="YOUR_REDDIT_CLIENT_SECRET_HERE",
             user_agent="fake_image_detector_v1.0"
         )
 
